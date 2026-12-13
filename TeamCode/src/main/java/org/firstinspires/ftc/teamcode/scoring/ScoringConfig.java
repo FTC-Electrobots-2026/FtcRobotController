@@ -13,7 +13,7 @@ public final class ScoringConfig {
     public static final double WINDMILL_INTAKE_ASSIST_POWER = 0.5;
 
     /////////////in case you need to adjust shooter/flywheel speed at start, come here
-    public static final double SHOOTER_BASELINE_RPM = 3100.0;
+    public static final double SHOOTER_BASELINE_RPM = 2700.0;
     /////////////in case you need to adjust shooter/flywheel speed at start, come here
 
     public static final double SHOOTER_YAW_ADJUSTER = 100;
