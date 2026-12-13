@@ -16,8 +16,6 @@ import static com.pedropathing.ivy.pedro.PedroCommands.follow;
 import com.qualcomm.robotcore.eventloop.opmode.Autonomous;
 import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
 
-import org.firstinspires.ftc.teamcode.pedro.Constants;
-
 @Autonomous(name = "PedroPathingPos1", group = "Autonomous")
 public class PedroPathingPos1 extends LinearOpMode {
 
@@ -25,8 +23,8 @@ public class PedroPathingPos1 extends LinearOpMode {
 
     private final PoseFactory poseFactory = PoseFactory.degrees();
 
-    private final Pose start = poseFactory.of(8.9151, 132.1691, 0);
-    private final Pose path1 = poseFactory.of(9.9388, 115.041, 0);
+    private final Pose start = poseFactory.of(7.9939, 133.8273, 0);
+    private final Pose path1 = poseFactory.of(7.7279, 113.5671, 0);
 
     // Autonomous routine
     public Command autoRoutine() {
@@ -63,6 +61,6 @@ public class PedroPathingPos1 extends LinearOpMode {
     }
 
     public Path path1() {
-        return Paths.line(start, path1).linear(start, path1);
+        return Paths.line(start, path1).constant(path1);
     }
 }
